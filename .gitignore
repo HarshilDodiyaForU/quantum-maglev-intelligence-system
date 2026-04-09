@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+data/*.csv
+!data/sample_telemetry.csv
+.DS_Store
+simulator/venv/
+simulator/.venv/
